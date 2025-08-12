@@ -13,7 +13,7 @@ const AboutUs = () => {
         <section className="pt-[70px] max-w-6xl mx-auto flex flex-col lg:flex-row gap-12 bg-white shadow-lg rounded-lg overflow-hidden">
             <div className="lg:w-1/2 p-8 flex flex-col justify-center">
             <h1 className="text-4xl font-extrabold text-gray-900 text-center lg:text-left mb-6">
-                About Us
+                Contect Us
             </h1>
             <p className="text-lg text-gray-600 leading-relaxed mb-4">
                 Welcome to The Workshop, your go-to destination for powerful, precision-crafted tools. Founded in the 2000s, our workshop is dedicated to creating smooth, efficient projects for all undertakings, whether it’s tackling a major construction job, completing a DIY task, or simply maintaining your space.
@@ -24,7 +24,7 @@ const AboutUs = () => {
             <p className="text-lg text-gray-600 leading-relaxed mb-6">
                 We pride ourselves on our commitment to quality and customer satisfaction. Our team works closely with each client to understand their needs, ensuring that every tool is a high-performance solution tailored to your specific requirements. Whether you’re looking for a simple, reliable model or an advanced, feature-packed machine, we’ve got you covered.  
             </p>
-
+            
             <div className="flex space-x-4 justify-center lg:justify-start">
                 <a href="#" className="text-blue-500">
                 <FontAwesomeIcon icon={faFacebook} size="2x" />

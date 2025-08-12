@@ -1,22 +1,22 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom'; // ← Step 1
+import { useNavigate } from 'react-router-dom';
 
 function Login() {
-    const [email, setEmail] = useState('');
+    const [phone, setPhone] = useState('');
     const [password, setPassword] = useState('');
-    const navigate = useNavigate(); // ← Step 2
+    const navigate = useNavigate();
 
     const handleSubmit = (e) => {
         e.preventDefault();
 
         // (Fake login logic) - replace with real auth check later
-        if (email && password) {
-            alert(`Logged in as: ${email}`);
-            navigate('/home'); // ← Step 3: redirect to /home
+        if (phone && password) {
+            alert(`Logged in with phone: ${phone}`);
+            navigate('/home');
         } else {
             alert('Invalid login');
         }
-    };
+    }; 
 
     return (
         <div className="min-h-screen flex items-center justify-center bg-gray-100">
@@ -24,12 +24,12 @@ function Login() {
                 <h2 className="text-2xl font-bold text-center mb-6">Login</h2>
                 <form onSubmit={handleSubmit} className="space-y-4">
                     <div>
-                        <label htmlFor="email" className="block text-sm font-medium text-gray-700">Email</label>
+                        <label htmlFor="phone" className="block text-sm font-medium text-gray-700">Phone Number</label>
                         <input
-                            id="email"
-                            type="email"
-                            value={email}
-                            onChange={(e) => setEmail(e.target.value)}
+                            id="phone"
+                            type="tel"
+                            value={phone}
+                            onChange={(e) => setPhone(e.target.value)}
                             required
                             className="w-full mt-1 p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                         />

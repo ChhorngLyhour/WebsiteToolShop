@@ -24,19 +24,20 @@ function Keyboard({ search }) {
 	const isKeyboardPage = location.pathname === "/keyboard";
 
 	const productImage3 = [
-		{ name: "ASUS Vivobook", price: 250, image: Image1 },
-		{ name: "ASUS TUF Gaming", price: 300, image: Image2 },
-		{ name: "HP Pavilion", price: 280, image: Image3 },
-		{ name: "Dell Inspiron", price: 270, image: Image4 },
-		{ name: "Lenovo IdeaPad", price: 260, image: Image5 },
-		{ name: "Acer Aspire", price: 230, image: Image6 },
-		{ name: "MacBook Air", price: 999, image: Image7 },
-		{ name: "Samsung Galaxy Book", price: 350, image: Image8 },
-		{ name: "Keyboard Model A", price: 25, image: Image10 },
-		{ name: "Keyboard Model B", price: 25, image: Image11 },
-		{ name: "Keyboard Model C", price: 25, image: Image13 },
-		{ name: "Keyboard Model D", price: 25, image: Image12 },
+		{ name: "Logitech K120", price: 20, image: Image1 },
+		{ name: "Logitech MX Keys", price: 90, image: Image2 },
+		{ name: "Razer BlackWidow V3", price: 120, image: Image3 },
+		{ name: "Corsair K95 RGB Platinum", price: 150, image: Image4 },
+		{ name: "SteelSeries Apex Pro", price: 180, image: Image5 },
+		{ name: "Redragon K552", price: 40, image: Image6 },
+		{ name: "HyperX Alloy FPS Pro", price: 85, image: Image7 },
+		{ name: "Keychron K6", price: 70, image: Image8 },
+		{ name: "Ducky One 2 Mini", price: 110, image: Image10 },
+		{ name: "Anne Pro 2", price: 95, image: Image11 },
+		{ name: "RK Royal Kludge RK61", price: 65, image: Image13 },
+		{ name: "Cooler Master SK622", price: 99, image: Image12 },
 	];
+
 
 	const [ratings3, setRatings3] = useState(Array(productImage3.length).fill(0));
 

@@ -14,25 +14,23 @@ import Image9 from '../assets/Image/Mouse/9.jpg';
 import Image10 from '../assets/Image/Mouse/10.jpg';
 import Image11 from '../assets/Image/Mouse/11.jpg';
 import Image12 from '../assets/Image/Mouse/12.jpg';
-import Image13 from '../assets/Image/Mouse/13.jpg';
 import Footer from "./Footer";
 
 function Mouse({ search }) {
 	const navigate = useNavigate();
 	const productImage3 = [
-		{ name: "ASUS Vivobook", price: 250, image: Image1 },
-		{ name: "ASUS TUF Gaming", price: 300, image: Image2 },
-		{ name: "HP Pavilion", price: 280, image: Image3 },
-		{ name: "Dell Inspiron", price: 270, image: Image4 },
-		{ name: "Lenovo IdeaPad", price: 260, image: Image5 },
-		{ name: "Acer Aspire", price: 230, image: Image6 },
-		{ name: "MacBook Air", price: 999, image: Image7 },
-		{ name: "Samsung Galaxy Book", price: 350, image: Image8 },
-		{ name: "Samsung Galaxy Book", price: 350, image: Image9 },
-		{ name: " Mouse", price: 25, image: Image10 },
-		{ name: " Mouse", price: 25, image: Image11 },
-		{ name: " Mouse", price: 25, image: Image13 },
-		{ name: " Mouse", price: 25, image: Image12 },
+		{ name: "Logitech MX Master 3", price: 100, image: Image1 },
+		{ name: "Razer DeathAdder V2", price: 70, image: Image2 },
+		{ name: "Corsair Dark Core RGB", price: 80, image: Image3 },
+		{ name: "SteelSeries Rival 3", price: 50, image: Image4 },
+		{ name: "Logitech G502 Hero", price: 80, image: Image5 },
+		{ name: "Microsoft Surface Mouse", price: 60, image: Image6 },
+		{ name: "HP X4000b Bluetooth Mouse", price: 40, image: Image7 },
+		{ name: "Apple Magic Mouse 2", price: 110, image: Image8 },
+		{ name: "Roccat Kone Pro", price: 90, image: Image9 },
+		{ name: "Logitech M185", price: 20, image: Image10 },
+		{ name: "Glorious Model O", price: 50, image: Image11 },
+		{ name: "BenQ Zowie EC2", price: 70, image: Image12 },
 	];
 
 	const [ratings3, setRatings3] = useState(Array(productImage3.length).fill(0));

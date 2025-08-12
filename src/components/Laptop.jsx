@@ -2,7 +2,6 @@ import { useNavigate } from "react-router-dom";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faStar } from '@fortawesome/free-solid-svg-icons';
 import { useState } from "react";
-import Image1 from '../assets/Image/Laptop/9.jpg';
 import Image2 from '../assets/Image/Laptop/25.jpg';
 import Image3 from '../assets/Image/Laptop/19.jpg';
 import Image4 from '../assets/Image/Laptop/21.jpg';
@@ -20,18 +19,18 @@ import Footer from "./Footer";
 function Laptop({ search }) {
 	const navigate = useNavigate();
 	const productImage3 = [
-		{ name: "ASUS Vivobook", price: 250, image: Image1 },
-		{ name: "ASUS TUF Gaming", price: 300, image: Image2 },
-		{ name: "HP Pavilion", price: 280, image: Image3 },
-		{ name: "Dell Inspiron", price: 270, image: Image4 },
-		{ name: "Lenovo IdeaPad", price: 260, image: Image5 },
-		{ name: "Acer Aspire", price: 230, image: Image6 },
-		{ name: "MacBook Air", price: 999, image: Image7 },
-		{ name: "Samsung Galaxy Book", price: 350, image: Image8 },
-		{ name: " Mouse", price: 25, image: Image10 },
-		{ name: " Mouse", price: 25, image: Image11 },
-		{ name: " Mouse", price: 25, image: Image13 },
-		{ name: " Mouse", price: 25, image: Image12 },
+		{ name: "ASUS ROG Zephyrus", price: 1250, image: Image2 },
+		{ name: "HP Envy x360", price: 850, image: Image3 },
+		{ name: "Dell XPS 13", price: 1100, image: Image4 },
+		{ name: "Lenovo Legion 5", price: 980, image: Image5 },
+		{ name: "Acer Swift 3", price: 720, image: Image6 },
+		{ name: "MacBook Pro M2", price: 1499, image: Image7 },
+		{ name: "Samsung Notebook 9", price: 670, image: Image8 },
+		{ name: "ASUS ZenBook 14", price: 890, image: Image9 },
+		{ name: "HP Spectre x360", price: 1199, image: Image10 },
+		{ name: "Dell Latitude 7420", price: 1050, image: Image11 },
+		{ name: "Lenovo Yoga 7i", price: 950, image: Image12 },
+		{ name: "Acer Nitro 5", price: 870, image: Image13 },
 	];
 
 	const [ratings3, setRatings3] = useState(Array(productImage3.length).fill(0));

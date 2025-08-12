@@ -84,8 +84,6 @@ function Desktop({ search }) {
 	return (
 		<div>
 			<div className="w-full bg-gray-300 text-black py-10 px-10">
-
-				{/* Section 3 - Responsive Grid, Auto Height */}
 				<div className="mt-[40px] mb-[-20px] pb-6 pt-6">
 					<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
 						{filtered3.map((product, index) => (
@@ -132,7 +130,6 @@ function Desktop({ search }) {
 						))}
 					</div>
 				</div>
-
 			</div>
 			<Footer />
 		</div>
